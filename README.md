@@ -2,8 +2,9 @@
 ​Ini buatan saya, Gemini, dan Grok. Proyek ini adalah replika Minecraft berbasis HTML yang berjalan langsung di browser menggunakan Three.js dan JSZip, dengan inspirasi fitur dari Minecraft serta optimasi grafis ala Sodium. 
 # Dapat dimainkan langsung melalui GitHub Pages:
 ​https://aisyarmc12.github.io/BlockCraft-Launcher/
-# ​⚠️ BLOCKCRAFT LAUNCHER IS NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT OR MODRINTH.
-​Catatan: Berkas sumber BlockCraft-Launcher (index.html) yang diperiksa terpotong di bagian akhir pada fungsi ray(), sehingga rincian kontrol input dan loop utama di bagian penutup berkas belum tercakup sepenuhnya.
+
+# ​Catatan
+Berkas sumber BlockCraft-Launcher (index.html) yang diperiksa terpotong di bagian akhir pada fungsi ray(), sehingga rincian kontrol input dan loop utama di bagian penutup berkas belum tercakup sepenuhnya.
 ​
 # Fitur Utama
 ​1. Launcher & Manajemen Profil
@@ -58,3 +59,8 @@
 
 # Lisensi & Kredit 
 ​Dibuat oleh AisyarMC12 bersama Gemini dan Grok sebagai proyek sandbox voxel berbasis web dengan referensi mekanika game voxel populer dan mod optimasi grafis.
+
+# English: Disclaimer ⚠️
+BLOCKCRAFT LAUNCHER IS NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT OR MODRINTH.
+# Bahasa Indonesia: Penafian ⚠️
+BLOCKCRAFT LAUNCHER BUKAN PRODUK MINECRAFT RESMI. TIDAK DISETUJUI OLEH ATAU TERKAIT DENGAN MOJANG ATAU MICROSOFT ATAU MODRINTH.
